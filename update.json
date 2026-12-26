@@ -8,7 +8,7 @@
   "imageUrl": "https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPO/main/banner.jpg",
   "downloadUrl": "https://t.me/elitevishal",
   "telegramUrl": "https://t.me/elitevishal",
-  "showEveryOpen": true,
+  "showEveryOpen": false,
   "buttons": {
     "update": "Update Now",
     "telegram": "Join Telegram",
