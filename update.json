@@ -1,8 +1,8 @@
 {
   "latestVersionCode": 2,
   "latestVersionName": "1.0.1",
-  "forceUpdate": false,
-  "minVersionCode": 1,
+  "forceUpdate": true,
+  "minVersionCode": 2,
   "title": "Elite Update",
   "message": "Naya update aa gaya hai! Naye features aur fixes ke liye update kar lo.",
   "imageUrl": "https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPO/main/banner.jpg",
