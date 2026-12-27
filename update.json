@@ -1,17 +1,7 @@
 {
-  "latestVersionCode": 999999999999999999999999,
-  "latestVersionName": "1.0.1",
-  "forceUpdate": true,
-  "minVersionCode": 2,
-  "title": "Elite Update",
-  "message": "Naya update aa gaya hai! Naye features aur fixes ke liye update kar lo.",
-  "imageUrl": "",
-  "downloadUrl": "https://t.me/elitevishal",
-  "telegramUrl": "https://t.me/elitevishal",
-  "showEveryOpen": false,
-  "buttons": {
-    "update": "Update Now",
-    "telegram": "Join Telegram",
-    "later": "Later"
-  }
+  "version": 99,
+  "url": "https://t.me/elitebroooo",
+  "title": "Update Required",
+  "msg": "bhai sahab bahut editing ho gai ab thoda update bhi kr lo apna Cutcut 😁.",
+  "cancel": false
 }
